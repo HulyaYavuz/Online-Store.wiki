@@ -7,3 +7,8 @@ Projede kullanıcı için işlemler olduğu gibi kurumsal kullanıcıları da d�
 Sitemize giriş yaptığımız zaman son indirimler ve yeni gelenler ürünler karşılamaktadır.Ürünler kendi içerisinde kategorilenebilmektedir.
 ![](C:\Users\Hulya\Desktop\p1)
 
+## Ürün Detay Sayfası 
+
+Sayfada gezerken beğendiğiniz ürün üzerine tıklayarak modalpopup da hızlı bir görünüm oluşturulur.Daha sonra tüm özellikleri gör seçeneği ile ürün detayına yönlendirme sağlanır.
+
+
