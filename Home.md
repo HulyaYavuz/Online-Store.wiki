@@ -13,12 +13,12 @@ Sayfada gezerken beğendiğiniz ürün üzerine tıklayarak modalpopup da hızl�
 
  
 
-Kategorilendirme
+##  Kategorilendirme
 Sayfa içerisinde istediğiniz ürüne daha kolay ulaşmak için kategori ile filtreleme yapabilirsiniz.
  
  
 
-Sepet İşlemleri
+## Sepet İşlemleri
 Sepete eklediğiniz ürünlerinizin fiyatlarını sayfada dolaşırken sepet widget'ında görebilirsiniz.
  
 
@@ -28,7 +28,7 @@ Sepetinizi görüntüleyerek istediğiniz ürüne ekleme yada çıkarma yapabili
 Sepeti kontrol edip fatura bilgilerinizi girerken sepet özetinizde sunularak kolaylık sağlanmıştır.
  
 
-YÖNETİM PANELİ İŞLEMLERİ 
+## YÖNETİM PANELİ İŞLEMLERİ 
 Panelde yöneticinin kolaylıkla sayfaya düzenlemeler yapabileceği işlemler düşünüldü.
  
  
