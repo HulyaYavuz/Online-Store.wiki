@@ -11,4 +11,31 @@ Sitemize giriş yaptığımız zaman son indirimler ve yeni gelenler ürünler k
 
 Sayfada gezerken beğendiğiniz ürün üzerine tıklayarak modalpopup da hızlı bir görünüm oluşturulur.Daha sonra tüm özellikleri gör seçeneği ile ürün detayına yönlendirme sağlanır.
 
+ 
+
+Kategorilendirme
+Sayfa içerisinde istediğiniz ürüne daha kolay ulaşmak için kategori ile filtreleme yapabilirsiniz.
+ 
+ 
+
+Sepet İşlemleri
+Sepete eklediğiniz ürünlerinizin fiyatlarını sayfada dolaşırken sepet widget'ında görebilirsiniz.
+ 
+
+Sepetinizi görüntüleyerek istediğiniz ürüne ekleme yada çıkarma yapabilirsiniz.Kaldığınız yerden alışverişe devam edebilirsiniz.
+ 
+
+Sepeti kontrol edip fatura bilgilerinizi girerken sepet özetinizde sunularak kolaylık sağlanmıştır.
+ 
+
+YÖNETİM PANELİ İŞLEMLERİ 
+Panelde yöneticinin kolaylıkla sayfaya düzenlemeler yapabileceği işlemler düşünüldü.
+ 
+ 
+
+Düzenleme yapabileceği ürüne rahatça ulaşılabilmesi için filtreleme yapıldı.
+ 
+
+
+
 
